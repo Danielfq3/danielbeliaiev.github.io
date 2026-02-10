@@ -1,0 +1,67 @@
+p, ol {text-align: center; color: #d8dee9; font-family: "Consolas"; font-size: 24px; margin: 32px}
+h1, h2 {text-align: center; color: #ec6066; font-family: "Consolas"; font-size: 24px}
+
+body {
+	background-color: #303841;
+} 
+
+button {
+	display: block;
+	margin: auto;
+}
+a {text-align: center; color: #000000; font-family: "Consolas"; font-size: 24px}
+
+ul {
+    text-align: left;
+    margin: auto;
+    padding-left: 40px; /* restores normal indentation */
+    color: #d8dee9;
+    font-family: "Consolas";
+    font-size: 24px;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333333;
+}
+
+.menu > li {
+    float: left;
+}
+
+.menu > li > a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 32px 16px;
+    text-decoration: none;
+}
+
+.menu > li > a:hover {
+    background-color: #111111;
+}
+
+table, th, tr {
+	border: thin solid;
+	font-size: 24px;
+	background-color: #4f565e;
+	font-family: "Consolas";
+	color: #d8dee9;
+	border-collapse: collapse;
+	padding: 2px;
+	margin: 8px;
+	height: 16px;
+}
+
+td {
+	colspan: 10;
+}
+
+img {
+	border: 2px solid #ec6066;
+	border-radius: 4px;
+	margin: 32px;
+}
